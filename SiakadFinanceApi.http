@@ -1,0 +1,41 @@
+@SiakadFinanceApi_HostAddress = http://localhost:5019
+
+GET {{SiakadFinanceApi_HostAddress}}/
+Accept: application/json
+
+###
+
+POST {{SiakadFinanceApi_HostAddress}}/api/sync
+Accept: application/json
+
+###
+
+GET {{SiakadFinanceApi_HostAddress}}/api/sync/status
+Accept: application/json
+
+###
+
+GET {{SiakadFinanceApi_HostAddress}}/api/mahasiswa
+Accept: application/json
+
+###
+
+POST {{SiakadFinanceApi_HostAddress}}/api/mahasiswa
+Content-Type: application/json
+Accept: application/json
+
+{
+  "nama": "Budi Santoso",
+  "programStudi": "Teknologi Informasi",
+  "mataKuliah": ["PAA", "Pemrograman Web"],
+  "statusAkademik": "Aktif",
+  "nilaiUkt": null,
+  "totalDibayar": 1000000
+}
+
+###
+
+GET {{SiakadFinanceApi_HostAddress}}/api/keuangan
+Accept: application/json
+
+###
